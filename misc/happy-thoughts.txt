@@ -1,0 +1,22 @@
+-----------------------------------
+
+expr -> checker -> log (?)
+
+expr -> builder -> atoms
+
+atoms -> linker -> linked_atoms
+
+linked_atoms -> executor -> result
+
+result -> cli
+
+-----------------------------------
+
+	
+lc_atom_header
+
+lc_atom_variable
+lc_atom_function
+lc_atom_literal
+lc_atom_operation
+
