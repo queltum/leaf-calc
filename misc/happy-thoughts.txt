@@ -12,7 +12,8 @@ result -> cli
 
 -----------------------------------
 
-	
+lc_ctx
+
 lc_atom_header
 
 lc_atom_variable
@@ -20,3 +21,12 @@ lc_atom_function
 lc_atom_literal
 lc_atom_operation
 
+-----------------------------------
+
+1. Implement logger
+2. Implement allocator
+3. Implement lc_ctx
+
+4. Implement lc_atom_header (!)
+
+-----------------------------------
